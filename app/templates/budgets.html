@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Budgets{% endblock %}
+{% block page %}budgets{% endblock %}
+{% block heading %}Budgets{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Set a monthly limit</h2>
+  <p class="muted small-text">Saving a limit for a category that already has one updates it.</p>
+  <form id="budgetForm" class="inline-form" novalidate>
+    <label>Category <select name="category" required></select></label>
+    <label>Monthly limit <input name="limit" type="number" step="0.01" min="0.01" inputmode="decimal" required></label>
+    <button class="btn primary">Save budget</button>
+  </form>
+  <small class="field-error" id="budgetError"></small>
+</section>
+<section class="card">
+  <div class="toolbar"><h2>Progress</h2><label class="inline">Month <input type="month" id="monthInput"></label></div>
+  <div id="budgetList" class="budget-list"></div>
+</section>
+{% endblock %}
