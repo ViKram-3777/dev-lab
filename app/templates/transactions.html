@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Transactions{% endblock %}
+{% block page %}transactions{% endblock %}
+{% block heading %}Transactions{% endblock %}
+{% block content %}
+<div class="toolbar wrap">
+  <label class="inline">Month <input type="month" id="monthInput"></label>
+  <button class="btn ghost small" id="allTime" type="button">All time</button>
+  <select id="typeFilter" aria-label="Filter by type">
+    <option value="">All types</option><option value="income">Income</option><option value="expense">Expenses</option>
+  </select>
+  <input type="search" id="search" placeholder="Search description or category" aria-label="Search">
+  <a class="btn ghost small" id="exportLink" href="#">Export CSV</a>
+</div>
+<section class="card flush">
+  <p class="muted pad" id="txSummary"></p>
+  <table class="table" id="txTable">
+    <thead><tr><th>Date</th><th>Category</th><th>Description</th><th class="num">Amount</th><th></th></tr></thead>
+    <tbody id="txBody"></tbody>
+  </table>
+  <p class="empty muted" id="txEmpty" hidden>No transactions match these filters.</p>
+</section>
+{% endblock %}
