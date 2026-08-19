@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block page %}dashboard{% endblock %}
+{% block heading %}Dashboard{% endblock %}
+{% block content %}
+<div class="toolbar">
+  <label class="inline">Month <input type="month" id="monthInput"></label>
+  <a class="btn ghost small" id="exportLink" href="#">Export CSV</a>
+</div>
+<section class="stats">
+  <article class="card stat"><span class="muted">Income</span><strong id="statIncome" class="income">–</strong></article>
+  <article class="card stat"><span class="muted">Expenses</span><strong id="statExpense" class="expense">–</strong></article>
+  <article class="card stat"><span class="muted">Balance</span><strong id="statBalance">–</strong></article>
+  <article class="card stat"><span class="muted">Savings rate</span><strong id="statRate">–</strong></article>
+</section>
+<section class="grid-2">
+  <article class="card"><h2>Income vs expenses</h2><p class="muted small-text">Last 6 months</p>
+    <div class="chart-wrap"><canvas id="trendChart" role="img" aria-label="Income versus expenses by month"></canvas></div></article>
+  <article class="card"><h2>Spending by category</h2><p class="muted small-text">Selected month</p>
+    <div class="chart-wrap" id="catWrap"><canvas id="catChart" role="img" aria-label="Spending by category"></canvas></div>
+    <p class="empty muted" id="catEmpty" hidden>No expenses recorded this month.</p></article>
+</section>
+<section class="card"><h2>Budgets</h2><p class="muted small-text">Progress for the selected month</p>
+  <div id="budgetList" class="budget-list"></div></section>
+{% endblock %}
