@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}FinTrack{% endblock %} · FinTrack</title>
+  <meta name="csrf-token" content="{{ session['csrf'] }}">
+  <meta name="color-scheme" content="light dark">
+  <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="{% block page %}{% endblock %}">
+{% block body %}
+{% set ep = request.endpoint %}
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="brand"><span class="logo">₹</span> FinTrack</div>
+    <nav>
+      <a href="{{ url_for('views.dashboard') }}" class="{{ 'active' if ep == 'views.dashboard' }}">Dashboard</a>
+      <a href="{{ url_for('views.transactions') }}" class="{{ 'active' if ep == 'views.transactions' }}">Transactions</a>
+      <a href="{{ url_for('views.budgets') }}" class="{{ 'active' if ep == 'views.budgets' }}">Budgets</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="muted">@{{ g.user.username }}</span>
+      <form method="post" action="{{ url_for('auth.logout') }}">
+        <input type="hidden" name="csrf_token" value="{{ session['csrf'] }}">
+        <button class="btn ghost small">Log out</button>
+      </form>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+      <h1>{% block heading %}{% endblock %}</h1>
+      <div class="topbar-actions">
+        <button id="addTxBtn" class="btn primary">+ <span class="hide-sm">Add transaction</span></button>
+        <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </header>
+    <main class="content">{% block content %}{% endblock %}</main>
+  </div>
+</div>
+
+<dialog id="txDialog" aria-labelledby="txTitle">
+  <form id="txForm" novalidate>
+    <header class="dlg-head"><h2 id="txTitle">Add transaction</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">✕</button></header>
+    <div class="segmented" role="radiogroup" aria-label="Transaction type">
+      <label><input type="radio" name="type" value="expense" checked><span>Expense</span></label>
+      <label><input type="radio" name="type" value="income"><span>Income</span></label>
+    </div>
+    <label>Amount
+      <input name="amount" type="number" inputmode="decimal" step="0.01" min="0.01" placeholder="0.00" required>
+      <small class="field-error" data-error="amount"></small></label>
+    <label>Category
+      <select name="category" required></select>
+      <small class="field-error" data-error="category"></small></label>
+    <label>Date
+      <input name="date" type="date" required>
+      <small class="field-error" data-error="date"></small></label>
+    <label>Description <span class="muted">(optional)</span>
+      <input name="description" maxlength="120" placeholder="e.g. Weekly groceries">
+      <small class="field-error" data-error="description"></small></label>
+    <small class="field-error" data-error="form"></small>
+    <footer class="dlg-foot">
+      <button type="button" class="btn ghost" data-close>Cancel</button>
+      <button type="submit" class="btn primary" id="txSave">Save</button>
+    </footer>
+  </form>
+</dialog>
+{% endblock %}
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script id="boot" type="application/json">{{ boot | tojson }}</script>
+{% if g.user %}
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endif %}
+</body>
+</html>

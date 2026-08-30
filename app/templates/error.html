@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }}{% endblock %}
+{% block body %}
+<main class="auth">
+  <section class="auth-card center">
+    <h1>{{ code }}</h1>
+    <p class="muted">{{ message }}</p>
+    <a class="btn primary" href="{{ url_for('views.index') }}">Back to FinTrack</a>
+  </section>
+</main>
+{% endblock %}
