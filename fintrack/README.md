@@ -6,11 +6,26 @@ A full-stack expense tracker with budgets and analytics, built with **Flask, SQL
 Most people only discover overspending at month-end. FinTrack makes the picture visible as it happens: income vs expenses over six months, spending by category, and live budget progress that turns amber at 80% and red when exceeded.
 
 ## Screenshots
-Add your own after running the app (see *Demo data*), then keep these paths:
 
-| Dashboard (light) | Dashboard (dark) | Mobile |
-|---|---|---|
-| ![Dashboard](docs/screenshots/dashboard-light.png) | ![Dark mode](docs/screenshots/dashboard-dark.png) | ![Mobile](docs/screenshots/mobile.png) |
+### Dashboard
+
+| Dashboard (Light) | Dashboard (Dark) |
+|---|---|
+| ![Dashboard Light](docs/screenshots/dashboard-light.png) | ![Dashboard Dark](docs/screenshots/dashboard-dark.png) |
+
+### Application Features
+
+| Transactions | Budgets |
+|---|---|
+| ![Transactions](docs/screenshots/transactions.png) | ![Budgets](docs/screenshots/Budget.png) |
+
+### Mobile View
+
+![Mobile Dashboard](docs/screenshots/mobile.png)
+
+### Authentication
+
+![Login](docs/screenshots/Log-in.png)
 
 ## Features
 - Secure sign-up/login (hashed passwords, CSRF protection, session fixation protection)
