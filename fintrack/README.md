@@ -17,7 +17,7 @@ Most people only discover overspending at month-end. FinTrack makes the picture 
 
 | Transactions | Budgets |
 |---|---|
-| ![Transactions](docs/screenshots/transactions.png) | ![Budgets](docs/screenshots/Budget.png) |
+| ![Transactions](docs/screenshots/Transactions.png) | ![Budgets](docs/screenshots/Budget.png) |
 
 ### Mobile View
 
