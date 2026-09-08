@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Analyze a GitHub profile{% endblock %}
+{% block page %}analyze{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Understand any GitHub profile in seconds</h1>
+  <p class="muted">Languages, activity, top projects and a transparent portfolio health score, ready to improve.</p>
+  <form id="searchForm" class="search" novalidate>
+    <label class="sr-only" for="username">GitHub username</label>
+    <input id="username" name="username" placeholder="e.g. torvalds" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="39">
+    <button class="btn primary" id="searchBtn">Analyze</button>
+  </form>
+  <small class="field-error" id="formError" role="alert"></small>
+  {% if recent %}
+  <p class="recent"><span class="muted">Recently analyzed:</span>
+    {% for name in recent %}<a class="chip" href="{{ url_for('views.index', u=name) }}">{{ name }}</a>{% endfor %}
+  </p>
+  {% endif %}
+</section>
+<div id="status" aria-live="polite"></div>
+<div id="results"></div>
+{% endblock %}

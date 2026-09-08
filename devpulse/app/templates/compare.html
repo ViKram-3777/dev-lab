@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Compare developers{% endblock %}
+{% block page %}compare{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Compare two GitHub profiles</h1>
+  <p class="muted">See who leads on reach, activity and repository hygiene.</p>
+  <form id="compareForm" class="search two" novalidate>
+    <label class="sr-only" for="userA">First username</label>
+    <input id="userA" placeholder="First username" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="39">
+    <span class="vs">vs</span>
+    <label class="sr-only" for="userB">Second username</label>
+    <input id="userB" placeholder="Second username" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="39">
+    <button class="btn primary" id="searchBtn">Compare</button>
+  </form>
+  <small class="field-error" id="formError" role="alert"></small>
+  {% if recent %}
+  <p class="recent"><span class="muted">Recently analyzed:</span>
+    {% for name in recent %}<span class="chip static">{{ name }}</span>{% endfor %}</p>
+  {% endif %}
+</section>
+<div id="status" aria-live="polite"></div>
+<div id="results"></div>
+{% endblock %}
