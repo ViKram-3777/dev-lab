@@ -1,54 +1,59 @@
-# Dev Lab
+# Dev Lab 
 
-A collection of software development, data analytics, and AI projects built to demonstrate practical engineering skills and problem-solving.
+Welcome to **Dev Lab**, a collection of software development and data analytics projects built to explore real-world problems, strengthen engineering skills, and develop practical applications.
 
-## Projects
+This repository brings together independent projects covering full-stack development, backend engineering, data analytics, API integration, database management, and interactive dashboards.
 
-### 1. FinTrack – Personal Finance Management
+Each project focuses on practical implementation, clean code organization, and real-world functionality.
 
-A full-stack personal finance application built with Flask, SQLite, JavaScript, and Chart.js.
+## 📂 Projects
 
-**Features:**
+### 1. FinTrack — Personal Finance Dashboard
+
+A full-stack personal finance management application that helps users track income and expenses, manage budgets, and understand their spending through interactive dashboards.
+
+**Tech Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript
+
+**Key Features:**
 - User registration and authentication
-- Transaction management
-- Monthly budgets
-- Financial dashboard and charts
-- CSV transaction export
-- Responsive interface with light and dark themes
-- Automated tests and security protections
+- Income and expense management
+- Budget creation and tracking
+- Interactive financial dashboard
+- Transaction history and analytics
+- Responsive user interface
 
-**Tech Stack:** Python, Flask, SQLite, JavaScript, HTML, CSS, Chart.js
+[Explore FinTrack →](fintrack/)
 
-[View FinTrack](./fintrack)
+### 2. DevPulse — GitHub Profile Analyzer
 
-[View FinTrack Documentation](./fintrack/README.md)
+A GitHub profile analysis application that transforms public GitHub data into meaningful insights about developer activity, repositories, programming languages, and portfolio quality.
 
----
+**Tech Stack:** Python, Flask, SQLite, GitHub REST API, JavaScript, Chart.js
 
-### 2. DevPulse – GitHub Profile Analyzer
+**Key Features:**
+- GitHub profile and repository analysis
+- Programming language distribution
+- Repository and activity analytics
+- Portfolio health score with improvement suggestions
+- Side-by-side GitHub profile comparison
+- Interactive charts and visualizations
+- API caching and rate limiting
 
-A GitHub profile analytics application that transforms public GitHub data into interactive visual insights. Analyze developer profiles, explore repository activity, evaluate portfolio health, and compare two GitHub accounts.
+[Explore DevPulse →](devpulse/)
 
-**Features:**
-- GitHub profile analysis with key statistics
-- Programming language distribution and repository trends
-- Commit activity over the last 30 days
-- Top repositories and activity breakdown
-- Portfolio health score (0–100) with actionable improvement tips
-- Side-by-side profile comparison with radar chart
-- SQLite caching and GitHub API rate-limit handling
-- Shareable profile and comparison URLs
-- Responsive interface with dark and light themes
+## 🛠️ Technologies & Tools
 
-**Tech Stack:** Python, Flask, SQLite, GitHub REST API, JavaScript, HTML, CSS, Chart.js
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript, SQL |
+| Backend Development | Flask, REST APIs |
+| Frontend Development | HTML, CSS, JavaScript |
+| Databases | SQLite |
+| Data Visualization | Chart.js |
+| Development Tools | Git, GitHub, VS Code |
+| Testing | pytest |
 
-[View DevPulse](./devpulse)
-
-[View DevPulse Documentation](./devpulse/README.md)
-
----
-
-## Repository Structure
+## 📁 Repository Structure
 
 ```text
 dev-lab/
@@ -58,20 +63,35 @@ dev-lab/
 │   ├── docs/
 │   ├── scripts/
 │   ├── tests/
-│   └── README.md
+│   ├── README.md
+│   └── requirements.txt
 │
 ├── devpulse/
 │   ├── app/
 │   ├── docs/
-│   │   └── screenshots/
 │   ├── tests/
-│   ├── run.py
-│   └── README.md
+│   ├── README.md
+│   └── requirements.txt
 │
-├── .gitignore
 └── README.md
 ```
 
-## About
+Each project has its own README containing its overview, features, installation instructions, technologies, and screenshots.
 
-This repository serves as my development portfolio, showcasing projects that demonstrate practical software development, problem-solving, and technical skills. More projects will be added as they are completed.
+## 🎯 Purpose
+
+The goal of Dev Lab is to:
+
+- Build practical applications that solve real-world problems.
+- Apply software engineering concepts through hands-on development.
+- Explore backend development, APIs, databases, and frontend technologies.
+- Strengthen problem-solving, debugging, and testing skills.
+- Continuously expand a portfolio of software and analytics projects.
+
+## 🚧 Ongoing Development
+
+This repository is continuously evolving. New projects, features, improvements, and experiments will be added over time.
+
+---
+
+**Built with curiosity, consistency, and a passion for software development.**
