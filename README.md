@@ -78,7 +78,7 @@ dev-lab/
 
 Each project has its own README containing its overview, features, installation instructions, technologies, and screenshots.
 
-## 🎯 Purpose
+##  Purpose
 
 The goal of Dev Lab is to:
 
@@ -88,7 +88,7 @@ The goal of Dev Lab is to:
 - Strengthen problem-solving, debugging, and testing skills.
 - Continuously expand a portfolio of software and analytics projects.
 
-## 🚧 Ongoing Development
+##  Ongoing Development
 
 This repository is continuously evolving. New projects, features, improvements, and experiments will be added over time.
 
