@@ -10,11 +10,14 @@ Recruiters skim GitHub profiles in seconds, and developers rarely know how their
 
 ## Screenshots
 
-Add your own after running the app, keeping these paths:
+| **Analysis Dashboard** | **Additional Analysis View** |
+|---|---|
+| ![Analysis](docs/screenshots/analyze.png) | ![Additional Analysis](docs/screenshots/analyze1.png) |
 
-|Analysis|Compare|Dark mode / mobile|
-|-|-|-|
-|!\[Analysis](docs/screenshots/analyze.png)|!\[Compare](docs/screenshots/compare.png)|!\[Dark](docs/screenshots/dark-mobile.png)|![DevPulse Analysis Dashboard - Additional View](docs/screenshots/analyze1.png)
+| **Profile Comparison** | **Dark Mode / Mobile** |
+|---|---|
+| ![Compare](docs/screenshots/compare.png) | ![Dark Mode Mobile](docs/screenshots/dark-mobile.png) |
+
 
 ## Features
 
