@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Create account{% endblock %}
+{% block body %}
+<main class="auth">
+  <section class="auth-card">
+    <div class="brand"><span class="logo">▦</span> JobTrail</div>
+    <h1>Create your account</h1>
+    <p class="muted">Track every application from wishlist to offer.</p>
+    {% include "_flash.html" %}
+    <form method="post" novalidate>
+      <input type="hidden" name="csrf_token" value="{{ session['csrf'] }}">
+      <label>Username
+        <input name="username" autocomplete="username" required autofocus pattern="[A-Za-z0-9_]{3,24}"
+               value="{{ form.get('username', '') }}"><small class="muted">3-24 letters, numbers or underscores</small></label>
+      <label>Password
+        <input type="password" name="password" autocomplete="new-password" minlength="8" required>
+        <small class="muted">At least 8 characters with a letter and a number</small></label>
+      <label>Confirm password
+        <input type="password" name="confirm" autocomplete="new-password" required></label>
+      <button class="btn primary block">Create account</button>
+    </form>
+    <p class="muted center">Already registered? <a href="{{ url_for('auth.login') }}">Log in</a></p>
+  </section>
+</main>
+{% endblock %}
