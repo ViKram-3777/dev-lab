@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Board{% endblock %}
+{% block page %}board{% endblock %}
+{% block mainclass %}wide{% endblock %}
+{% block actions %}<button id="addBtn" class="btn primary">+ <span class="hide-sm">Add application</span></button>{% endblock %}
+{% block content %}
+<div class="toolbar">
+  <input type="search" id="search" placeholder="Search company, role, location or notes" aria-label="Search applications">
+  <select id="priorityFilter" aria-label="Filter by priority">
+    <option value="">All priorities</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option>
+  </select>
+  <a class="btn ghost small" href="{{ url_for('api.export_csv') }}">Export CSV</a>
+</div>
+<details id="reminders" class="reminders" hidden>
+  <summary id="reminderSummary"></summary>
+  <ul id="reminderList"></ul>
+</details>
+<div id="board" class="board" aria-label="Application pipeline"></div>
+
+<dialog id="appDialog" aria-labelledby="dlgTitle">
+  <form id="appForm" novalidate>
+    <header class="dlg-head"><h2 id="dlgTitle">Add application</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">✕</button></header>
+    <div class="form-grid">
+      <label>Company *<input name="company" maxlength="80" required><small class="field-error" data-error="company"></small></label>
+      <label>Role *<input name="role" maxlength="80" required><small class="field-error" data-error="role"></small></label>
+      <label>Status<select name="status"></select></label>
+      <label>Priority<select name="priority"></select></label>
+      <label>Location<input name="location" maxlength="80" placeholder="e.g. Pune / Remote"><small class="field-error" data-error="location"></small></label>
+      <label>Salary<input name="salary" maxlength="40" placeholder="e.g. 6-8 LPA"><small class="field-error" data-error="salary"></small></label>
+      <label class="span">Job link<input name="job_url" type="url" maxlength="300" placeholder="https://"><small class="field-error" data-error="job_url"></small></label>
+      <label>Applied on<input name="applied_date" type="date"><small class="field-error" data-error="applied_date"></small></label>
+      <label>Follow up on<input name="follow_up_date" type="date"><small class="field-error" data-error="follow_up_date"></small></label>
+      <label class="span">Notes<textarea name="notes" rows="4" maxlength="2000" placeholder="Contacts, referral, interview feedback…"></textarea><small class="field-error" data-error="notes"></small></label>
+    </div>
+    <section id="timelineWrap" hidden><h3>History</h3><ol id="timeline" class="timeline"></ol></section>
+    <small class="field-error" data-error="form"></small>
+    <footer class="dlg-foot">
+      <button type="button" class="btn ghost danger" id="deleteBtn" hidden>Delete</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn ghost" data-close>Cancel</button>
+      <button type="submit" class="btn primary" id="saveBtn">Save</button>
+    </footer>
+  </form>
+</dialog>
+{% endblock %}
