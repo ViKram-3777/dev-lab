@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Insights{% endblock %}
+{% block page %}insights{% endblock %}
+{% block content %}
+<h1 class="page-title">Pipeline insights</h1>
+<div id="empty" class="card empty" hidden>
+  <h2>Nothing to analyze yet</h2>
+  <p class="muted">Add your first application on the board and your funnel will appear here.</p>
+  <a class="btn primary" href="{{ url_for('views.board') }}">Go to board</a>
+</div>
+<div id="content" hidden>
+  <section class="stats" id="statCards"></section>
+  <section class="grid-2">
+    <article class="card"><h2>Hiring funnel</h2><p class="muted small">Applications that ever reached each stage</p>
+      <div class="chart-wrap"><canvas id="funnelChart" role="img" aria-label="Hiring funnel"></canvas></div></article>
+    <article class="card"><h2>Where applications stand</h2><p class="muted small">Current status of every application</p>
+      <div class="chart-wrap"><canvas id="statusChart" role="img" aria-label="Applications by status"></canvas></div></article>
+  </section>
+  <article class="card"><h2>Applications per week</h2><p class="muted small">Based on applied dates, last 8 weeks</p>
+    <div class="chart-wrap"><canvas id="weeklyChart" role="img" aria-label="Applications per week"></canvas></div></article>
+</div>
+{% endblock %}
