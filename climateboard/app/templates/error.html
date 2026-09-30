@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }} · ClimateBoard{% endblock %}
+{% block body %}
+<main class="container center-page"><h1>{{ code }}</h1><p class="muted">{{ message }}</p>
+  <a class="btn primary" href="{{ url_for('views.index') }}">Back to ClimateBoard</a></main>
+{% endblock %}

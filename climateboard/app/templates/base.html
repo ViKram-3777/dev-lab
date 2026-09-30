@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}ClimateBoard{% endblock %}</title>
+  <meta name="description" content="Weather, air quality and outdoor insights for any city.">
+  <meta name="color-scheme" content="light dark">
+  <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+{% block body %}{% endblock %}
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script id="boot" type="application/json">{{ boot | tojson }}</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,17 +1,24 @@
 # Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Local database and instance files
 instance/
+*.sqlite
+*.sqlite3
+*.db
 
 # Python environments
 .venv/
 venv/
 
-# Python cache
+# Python cache and testing artifacts
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.coverage
+htmlcov/
 
 # IDE settings
 .vscode/
@@ -19,3 +26,4 @@ __pycache__/
 
 # OS files
 .DS_Store
+Thumbs.db
