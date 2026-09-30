@@ -1,8 +1,8 @@
-# Dev Lab 
+# Dev Lab
 
-Welcome to **Dev Lab**, a collection of software development and data analytics projects built to explore real-world problems, strengthen engineering skills, and develop practical applications.
+Welcome to **Dev Lab**, a collection of software development and data analytics projects built to solve practical problems, strengthen engineering skills, and explore modern technologies.
 
-This repository brings together independent projects covering full-stack development, backend engineering, data analytics, API integration, database management, and interactive dashboards.
+This repository brings together independent projects covering full-stack development, backend engineering, API integration, database management, data analytics, and interactive dashboards.
 
 Each project focuses on practical implementation, clean code organization, and real-world functionality.
 
@@ -24,6 +24,8 @@ A full-stack personal finance management application that helps users track inco
 
 [Explore FinTrack →](fintrack/)
 
+---
+
 ### 2. DevPulse — GitHub Profile Analyzer
 
 A GitHub profile analysis application that transforms public GitHub data into meaningful insights about developer activity, repositories, programming languages, and portfolio quality.
@@ -41,17 +43,40 @@ A GitHub profile analysis application that transforms public GitHub data into me
 
 [Explore DevPulse →](devpulse/)
 
+---
+
+### 3. JobTrail — Job Application Tracker
+
+A full-stack job application tracking system that helps users organize their job search through a Kanban-style board, manage application progress, schedule follow-ups, and analyze their job-search performance.
+
+**Tech Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript ES Modules, Chart.js
+
+**Key Features:**
+- Kanban board with drag-and-drop application management
+- Job application creation, editing, and deletion
+- Follow-up reminders with snooze functionality
+- Application status history and timeline
+- Search, priority filters, and CSV export
+- Hiring funnel and application analytics
+- Secure authentication and user-specific data
+- Responsive design with dark and light themes
+
+[Explore JobTrail →](jobtrail/)
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category | Technologies |
 |---|---|
 | Programming Languages | Python, JavaScript, SQL |
 | Backend Development | Flask, REST APIs |
-| Frontend Development | HTML, CSS, JavaScript |
+| Frontend Development | HTML5, CSS3, JavaScript |
 | Databases | SQLite |
 | Data Visualization | Chart.js |
-| Development Tools | Git, GitHub, VS Code |
+| API Integration | GitHub REST API |
 | Testing | pytest |
+| Development Tools | Git, GitHub, VS Code |
 
 ## 📁 Repository Structure
 
@@ -73,12 +98,20 @@ dev-lab/
 │   ├── README.md
 │   └── requirements.txt
 │
+├── jobtrail/
+│   ├── app/
+│   ├── docs/
+│   ├── scripts/
+│   ├── tests/
+│   ├── README.md
+│   └── requirements.txt
+│
 └── README.md
 ```
 
 Each project has its own README containing its overview, features, installation instructions, technologies, and screenshots.
 
-##  Purpose
+## 🎯 Purpose
 
 The goal of Dev Lab is to:
 
@@ -88,7 +121,7 @@ The goal of Dev Lab is to:
 - Strengthen problem-solving, debugging, and testing skills.
 - Continuously expand a portfolio of software and analytics projects.
 
-##  Ongoing Development
+## 🚀 Ongoing Development
 
 This repository is continuously evolving. New projects, features, improvements, and experiments will be added over time.
 
