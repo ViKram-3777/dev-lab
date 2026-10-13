@@ -65,16 +65,41 @@ A full-stack job application tracking system that helps users organize their job
 
 ---
 
+### 4. ClimateBoard — Weather & Air-Quality Dashboard
+
+A responsive weather and environmental intelligence dashboard that provides real-time weather conditions, forecasts, air-quality insights, and weather alerts using the Open-Meteo APIs.
+
+**Tech Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript ES Modules, Chart.js, Open-Meteo API
+
+**Key Features:**
+- Current weather conditions and location-based weather search
+- Location autocomplete and geolocation support
+- Interactive 24-hour weather forecasts
+- 7-day weather forecasts
+- Air Quality Index (AQI) monitoring
+- Outdoor activity suitability score
+- Weather alerts and rain insights
+- Interactive charts and visualizations
+- Dark and light themes with user preferences
+- Offline demo mode and cached data fallback
+- Responsive interface for desktop and mobile devices
+
+[Explore ClimateBoard →](climateboard/)
+
+[View ClimateBoard Documentation →](climateboard/README.md)
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category | Technologies |
 |---|---|
 | Programming Languages | Python, JavaScript, SQL |
 | Backend Development | Flask, REST APIs |
-| Frontend Development | HTML5, CSS3, JavaScript |
+| Frontend Development | HTML5, CSS3, JavaScript ES Modules |
 | Databases | SQLite |
 | Data Visualization | Chart.js |
-| API Integration | GitHub REST API |
+| API Integration | GitHub REST API, Open-Meteo API |
 | Testing | pytest |
 | Development Tools | Git, GitHub, VS Code |
 
@@ -105,6 +130,15 @@ dev-lab/
 │   ├── tests/
 │   ├── README.md
 │   └── requirements.txt
+│
+├── climateboard/
+│   ├── app/
+│   ├── docs/
+│   ├── scripts/
+│   ├── tests/
+│   ├── README.md
+│   ├── requirements.txt
+│   └── requirements-dev.txt
 │
 └── README.md
 ```
