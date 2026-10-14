@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filesense"
+version = "1.0.0"
+description = "Rule-based file organizer with preview, undo, folder watching and a local dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+web = ["Flask>=3.0,<4"]
+dev = ["Flask>=3.0,<4", "pytest>=8,<10"]
+
+[project.scripts]
+filesense = "filesense.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["filesense*"]
+
+[tool.setuptools.package-data]
+filesense = ["web/templates/*.html", "web/static/css/*", "web/static/js/*", "web/static/vendor/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
