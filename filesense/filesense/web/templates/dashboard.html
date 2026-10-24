@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block heading %}Dashboard{% endblock %}
+{% block content %}
+<section class="stats" id="stats"></section>
+<section class="card empty-state" id="welcome" hidden>
+  <h2>No runs yet</h2>
+  <p class="muted">Preview a folder on the <a href="{{ url_for('page_folders') }}">Folders</a> page, or run this in a terminal:</p>
+  <pre class="code">filesense organize ~/Downloads            # safe preview
+filesense organize ~/Downloads --apply    # do it (undo any time)</pre>
+</section>
+<section class="grid-2" id="charts" hidden>
+  <article class="card"><h2>Files by rule</h2><p class="muted small">Everything organized so far</p>
+    <div class="chart-wrap"><canvas id="ruleChart" role="img" aria-label="Files organized per rule"></canvas></div></article>
+  <article class="card"><h2>Activity</h2><p class="muted small">Files organized per day, last 14 days</p>
+    <div class="chart-wrap"><canvas id="dayChart" role="img" aria-label="Files organized per day"></canvas></div></article>
+</section>
+<section class="card" id="recentCard" hidden>
+  <div class="card-head"><h2>Recent runs</h2><a href="{{ url_for('page_runs') }}">View all</a></div>
+  <div class="table-wrap" id="recent"></div>
+</section>
+{% endblock %}

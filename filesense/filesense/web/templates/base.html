@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}FileSense{% endblock %} · FileSense</title>
+  <meta name="csrf-token" content="{{ session.get('csrf', '') }}">
+  <meta name="color-scheme" content="light dark">
+  <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="{{ page|default('') }}" data-run-id="{{ run_id|default('') }}">
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="{{ url_for('page_dashboard') }}"><span class="logo">⇄</span> FileSense</a>
+    <nav>
+      <a href="{{ url_for('page_dashboard') }}" class="{{ 'active' if page == 'dashboard' }}">📊 Dashboard</a>
+      <a href="{{ url_for('page_runs') }}" class="{{ 'active' if page == 'runs' }}">🕘 Runs</a>
+      <a href="{{ url_for('page_folders') }}" class="{{ 'active' if page == 'folders' }}">📁 Folders</a>
+      <a href="{{ url_for('page_rules') }}" class="{{ 'active' if page == 'rules' }}">🧩 Rules</a>
+    </nav>
+    <p class="sidebar-foot muted small">Local dashboard. It can only act on folders from your config file, and every run can be undone.</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+      <h1>{% block heading %}{% endblock %}</h1>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode">🌓</button>
+    </header>
+    <main class="content">{% block content %}{% endblock %}</main>
+  </div>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+<script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
