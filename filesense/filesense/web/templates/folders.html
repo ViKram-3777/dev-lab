@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Folders{% endblock %}
+{% block heading %}Folders{% endblock %}
+{% block content %}
+<div id="folders" class="folders"></div>
+<section class="card" id="noFolders" hidden>
+  <h2>No folders configured</h2>
+  <p class="muted">Add folders to your <code>filesense.toml</code> and restart the dashboard:</p>
+  <pre class="code">[[folders]]
+name = "Downloads"
+source = "~/Downloads"
+target = "~/Downloads/Sorted"   # optional
+recursive = false</pre>
+</section>
+<dialog id="confirm" aria-labelledby="confirmTitle">
+  <h2 id="confirmTitle">Organize files?</h2>
+  <p id="confirmText" class="muted"></p>
+  <div class="dlg-foot"><button class="btn ghost" id="confirmNo">Cancel</button><button class="btn primary" id="confirmYes">Organize</button></div>
+</dialog>
+{% endblock %}
