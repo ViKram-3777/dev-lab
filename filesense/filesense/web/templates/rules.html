@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Rules{% endblock %}
+{% block heading %}Rules{% endblock %}
+{% block content %}
+<section class="card">
+  <h2>Rule tester</h2><p class="muted small">Which rule would a file match? Nothing on disk is touched.</p>
+  <form id="tester" class="inline-form" novalidate>
+    <label>File name<input name="name" placeholder="Invoice-March.pdf" maxlength="255" required></label>
+    <label>Size<input name="size" value="1MB" placeholder="e.g. 2MB"></label>
+    <label>Age (days)<input name="age" type="number" min="0" step="any" value="1"></label>
+    <button class="btn primary">Test</button>
+  </form>
+  <p id="testResult" class="test-result" aria-live="polite"></p>
+</section>
+<section class="card"><h2>Rules</h2><p class="muted small" id="settings"></p><ol class="rules" id="rules"></ol></section>
+{% endblock %}
