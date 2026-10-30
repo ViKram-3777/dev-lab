@@ -90,6 +90,32 @@ A responsive weather and environmental intelligence dashboard that provides real
 
 ---
 
+### 5. FileSense — Rule-Based File Organizer
+
+A Python-based file organization tool that automatically classifies files using configurable TOML rules, with a command-line interface and a local web dashboard for managing and monitoring file organization.
+
+**Tech Stack:** Python, Flask, SQLite, TOML, HTML, CSS, JavaScript, pytest
+
+**Key Features:**
+- Rule-based file classification and organization
+- Configurable TOML organization rules
+- Safe preview mode before applying file operations
+- CLI commands for organizing, watching, history, and undo
+- Automatic folder monitoring with a watcher
+- Duplicate file detection
+- SQLite-based operation history and audit journal
+- Undo support for previously executed organization runs
+- Local web dashboard with folder previews and organization controls
+- Dashboard rule tester and run history
+- Collision-safe file handling to prevent overwriting existing files
+- Automated tests and browser-based end-to-end validation
+
+[Explore FileSense →](filesense/)
+
+[View FileSense Documentation →](filesense/README.md)
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category | Technologies |
@@ -100,7 +126,8 @@ A responsive weather and environmental intelligence dashboard that provides real
 | Databases | SQLite |
 | Data Visualization | Chart.js |
 | API Integration | GitHub REST API, Open-Meteo API |
-| Testing | pytest |
+| Configuration | TOML |
+| Testing | pytest, Browser E2E Testing |
 | Development Tools | Git, GitHub, VS Code |
 
 ## 📁 Repository Structure
@@ -139,6 +166,14 @@ dev-lab/
 │   ├── README.md
 │   ├── requirements.txt
 │   └── requirements-dev.txt
+│
+├── filesense/
+│   ├── filesense/
+│   ├── tests/
+│   ├── docs/
+│   ├── README.md
+│   ├── pyproject.toml
+│   └── LICENSE
 │
 └── README.md
 ```
