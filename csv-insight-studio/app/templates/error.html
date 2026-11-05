@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }} · CSV Insight Studio{% endblock %}
+{% block content %}
+<section class="card center-card"><h1>{{ code }}</h1><p class="muted">{{ message }}</p><a class="btn primary" href="{{ url_for('views.index') }}">Back to start</a></section>
+{% endblock %}
