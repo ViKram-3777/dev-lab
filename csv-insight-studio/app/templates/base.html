@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CSV Insight Studio{% endblock %}</title>
+  <meta name="csrf-token" content="{{ session['csrf'] }}">
+  <meta name="color-scheme" content="light dark">
+  <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="{{ page|default('') }}" data-dataset-id="{{ dataset_id|default('') }}">
+  <header class="nav">
+    <a class="brand" href="{{ url_for('views.index') }}"><span class="logo">▤</span><span class="brand-text">CSV Insight Studio</span></a>
+    <span class="spacer"></span>
+    {% block nav_extra %}{% endblock %}
+    <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode">🌓</button>
+  </header>
+  <main class="container {% block mainclass %}{% endblock %}">{% block content %}{% endblock %}</main>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
