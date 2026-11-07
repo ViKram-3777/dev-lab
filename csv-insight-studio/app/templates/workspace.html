@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ dataset_name }} · CSV Insight Studio{% endblock %}
+{% block mainclass %}wide{% endblock %}
+{% block content %}
+<section class="ws-head">
+  <div class="ws-title"><h1 id="dsName">{{ dataset_name }}</h1><p class="muted small" id="dsMeta"></p></div>
+  <div class="ws-actions">
+    <a class="btn ghost small" href="{{ url_for('views.index') }}">New upload</a>
+    <button class="btn danger small" id="deleteBtn" type="button">Delete</button>
+  </div>
+</section>
+<nav class="tabs" role="tablist" aria-label="Analysis sections">
+  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="columns" aria-selected="false">Columns</button>
+  <button role="tab" data-tab="correlations" aria-selected="false">Correlations</button>
+  <button role="tab" data-tab="explore" aria-selected="false">Explore</button>
+  <button role="tab" data-tab="data" aria-selected="false">Data</button>
+</nav>
+<div id="loading" class="skeleton" aria-live="polite"></div>
+<section id="tab-overview" class="panel" role="tabpanel" hidden></section>
+<section id="tab-columns" class="panel" role="tabpanel" hidden></section>
+<section id="tab-correlations" class="panel" role="tabpanel" hidden></section>
+<section id="tab-explore" class="panel" role="tabpanel" hidden></section>
+<section id="tab-data" class="panel" role="tabpanel" hidden></section>
+{% endblock %}
