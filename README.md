@@ -116,6 +116,32 @@ A Python-based file organization tool that automatically classifies files using 
 
 ---
 
+### 6. CSV Insight Studio — CSV Profiling & Data Visualization
+
+A full-stack data exploration application that lets users upload CSV files and instantly discover data quality issues, column statistics, correlations, and interactive visualizations without writing code.
+
+**Tech Stack:** Python, Flask, pandas, NumPy, SQLite, HTML, CSS, JavaScript ES Modules, Chart.js
+
+**Key Features:**
+- CSV upload with automatic delimiter and encoding detection
+- Intelligent column type inference and data profiling
+- Data quality score with actionable findings
+- Missing-value, duplicate, and outlier detection
+- Statistical summaries and column-level analysis
+- Pearson correlation analysis
+- Interactive chart builder with multiple chart types
+- Filtering, sorting, searching, and paginated data exploration
+- Export charts, cleaned CSV data, and profile reports
+- Session-private datasets and automatic data expiry
+- Responsive interface with dark and light themes
+- Automated Python tests and browser-based validation
+
+[Explore CSV Insight Studio →](csv-insight-studio/)
+
+[View CSV Insight Studio Documentation →](csv-insight-studio/README.md)
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category | Technologies |
@@ -124,7 +150,8 @@ A Python-based file organization tool that automatically classifies files using 
 | Backend Development | Flask, REST APIs |
 | Frontend Development | HTML5, CSS3, JavaScript ES Modules |
 | Databases | SQLite |
-| Data Visualization | Chart.js |
+| Data Analysis | pandas | NumPy |
+| Data Visualization | Chart.js | Interactive Charts |
 | API Integration | GitHub REST API, Open-Meteo API |
 | Configuration | TOML |
 | Testing | pytest, Browser E2E Testing |
@@ -174,6 +201,14 @@ dev-lab/
 │   ├── README.md
 │   ├── pyproject.toml
 │   └── LICENSE
+│
+├── csv-insight-studio/
+│   ├── app/
+│   ├── docs/
+│   ├── tests/
+│   ├── README.md
+│   ├── requirements.txt
+│   └── requirements-dev.txt
 │
 └── README.md
 ```
