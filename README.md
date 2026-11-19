@@ -150,8 +150,8 @@ A full-stack data exploration application that lets users upload CSV files and i
 | Backend Development | Flask, REST APIs |
 | Frontend Development | HTML5, CSS3, JavaScript ES Modules |
 | Databases | SQLite |
-| Data Analysis | pandas | NumPy |
-| Data Visualization | Chart.js | Interactive Charts |
+| Data Analysis | pandas, NumPy |
+| Data Visualization | Chart.js, Interactive Charts |
 | API Integration | GitHub REST API, Open-Meteo API |
 | Configuration | TOML |
 | Testing | pytest, Browser E2E Testing |
